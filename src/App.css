@@ -1,0 +1,163 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&display=swap');
+
+:root {
+--background: #e7eed0;
+--shadow: #cad1c3;
+--iconsOrTextp:#948e99;
+--subText: #51425f;
+--Title:#2e1437;
+--someTexts: #fff;
+}
+
+
+body{
+  margin: 0;
+
+  background-color: var(--background);
+
+}
+
+.tabs-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+
+
+h1 {
+  color:  var(--Title);
+  font-size: 4rem;
+  line-height: 1.1;
+  font-family: "Bitcount", system-ui;
+  align-items: center;
+}
+
+}
+  
+
+.tabs-header {
+  
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  font-family: "Archivo Black", sans-serif;
+  background-color:var(--subText);
+  color: var(--someTexts);
+  box-shadow: 3px 25px 13px -8px rgba(202,209,195,0.69);
+-webkit-box-shadow: 3px 25px 13px -8px rgba(202,209,195,0.69);
+-moz-box-shadow: 3px 25px 13px -8px rgba(202,209,195,0.69);
+    
+
+  }
+
+  button:hover {
+  border-color: #2e1437;
+}
+
+}
+
+
+.menu {
+
+    color: var(--subText);
+    font-family: "Archivo Black", sans-serif;
+    padding: 1rem;
+}
+
+
+
+.app-container {
+
+  logo {
+
+  font-size: 25px;
+  font-family: "Bitcount", system-ui;
+  color: var(--subText);
+  
+}
+
+button {
+
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  font-family: "Archivo Black", sans-serif;
+  background-color:var(--subText);
+  color: var(--someTexts);
+  box-shadow: 3px 25px 13px -8px rgba(202,209,195,0.69);
+-webkit-box-shadow: 3px 25px 13px -8px rgba(202,209,195,0.69);
+-moz-box-shadow: 3px 25px 13px -8px rgba(202,209,195,0.69);
+    
+
+  }
+
+  button:hover {
+  border-color: #2e1437;
+}
+
+
+
+}
+
+.tabs-conteiner {
+  h2 {
+    font-size: small;
+    font-family: "Archivo Black", sans-serif;
+    color: var(--subText);
+    text-align: center;
+  }
+  
+}
+
+
+.accordion-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+
+
+
+ 
+  h1 {
+    font-size: 3.2em;
+    line-height: 1.1;
+    color: var(--Title);
+    font-family: "Bitcount", system-ui;
+  }
+
+  p{
+    color: var(--subText);
+    font-family: "Archivo Black", sans-serif;
+  }
+  .accordion-list{
+    color: var(--subText);
+    font-family: "Archivo Black", sans-serif;
+  }
+}
+
+
+
+a {
+  font-weight: 500;
+  color: #2e1437;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #51425f;
+}
+
+
+
+
+
